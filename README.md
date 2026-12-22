@@ -10,8 +10,9 @@ I use machine learning to answer business questions: who to contact, what it cou
 |---|---|---|
 | [Bank marketing model on AWS](https://github.com/stack-ansh/bank-marketing-sagemaker) | Finds 61% of subscribers by flagging 20% of clients | Trained, deployed and evaluated the model on SageMaker |
 | [Donor re-activation model](https://github.com/stack-ansh/donor-reactivation-model) | Back-test: a €1,900 loss becomes a €7,344 profit | Model evaluation and business case |
+| [Influencer campaign review for Domyos](https://github.com/stack-ansh/influencer-campaign-roi) | Buyers 15 years younger, 51% return on a €30,000 budget (about 26% without VAT) | Live dashboard demo and recommendations |
 
-Both are team projects. Each one has a section on its limits.
+All three are team projects. Each one has a section on its limits.
 
 ## Tools
 
