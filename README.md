@@ -4,6 +4,8 @@ I use machine learning to answer business questions: who to contact, what it cou
 
 **Looking for a data internship in Europe from 19 July 2027.** Contact me on [LinkedIn](https://www.linkedin.com/in/an5harora).
 
+**Certification:** AWS Certified Cloud Practitioner (December 2026)
+
 ## Selected work
 
 | Project | Result | My part |
