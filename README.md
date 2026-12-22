@@ -2,7 +2,7 @@
 
 I use machine learning to answer business questions: who to contact, what it could earn, and where the model can go wrong.
 
-**Looking for a data internship in France from July 2027.**
+**Looking for a data internship in France from July 2027.** Contact me on [LinkedIn](https://www.linkedin.com/in/an5harora).
 
 ## Selected work
 
